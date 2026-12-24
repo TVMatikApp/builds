@@ -1,5 +1,5 @@
 # TVMatik - Tam Otomatik Nuvio
-TVMatik Uygulaması Kurulum ve Güncelleme Deposu
+TVMatik TV Box Uygulaması Kurulum ve Güncelleme Deposu
 
 Eklenti nedir, uzantı katalog koleksiyon ne oluyor nereye kuruluyor, güncel depolar hangisi takip edemiyorum kafam karıştı beceremiyorum diyenler burayı okuyabilir.
 
