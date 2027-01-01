@@ -9,5 +9,13 @@ Size sadece filmi/diziyi açıp Türkçe ses/dublaj öncelikli olarak izlemek ka
 Arkaplanda en güncel eklentiler taranıyor Türkçe ses bulup algıladığı anda altyazıyı kapatıp izletmeye başlıyor.
 Türkçe ses algılayamazsa en son altyazılı orjinal dilinde izliyorsunuz.
 
+Son güncelleme ile, varsayılan Türkçe ses/dublaj önceliği korunarak yeni Türkçe altyazılı ve 4K kaynak arama seçenekleri eklendi.
+İsteyen "izlemeye devam et" kartına veya detay sayfasındaki "Oynat" butonuna uzun basıp açılan diyalogda seçimini yapabilir.
+Seçimler değiştirilmedikçe bir sonraki oynatmalarda hatırlanır.
+
+Projeyi beğenerek kullanıyor ve sürekliliği için destek olmak istiyorsanız bağışlarınız için:
+https://kreosus.com/tvmatikapp
+
+
 
 
